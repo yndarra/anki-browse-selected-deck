@@ -17,6 +17,7 @@ This add-on makes **Browse** behave like **Add**: if a different deck is selecte
 - **`always` mode**: every Browse click returns the browser to the selected deck.
 - During review, Browse behaves as in Anki: the browser opens on the current card.
 - Unsaved edits in the browser's editor are saved before switching.
+- The selected deck is also **highlighted in the browser sidebar** (parents expanded, scrolled into view), both when the browser opens and when it switches. Highlighting does not run a search, so your current search stays.
 - Only the **main** browser window is affected. Extra windows from [Multiple Browser Windows](https://ankiweb.net/shared/info/1978418160) keep their searches.
 
 ## Settings
@@ -34,6 +35,7 @@ Shift+клик по строке колоды на главном экране �
 - Режим **`changed`** (по умолчанию): браузер переключается, только если с прошлого раза выбрана **другая** колода. Иначе твой текущий поиск остаётся.
 - Режим **`always`**: каждое «Обзор» возвращает браузер к выбранной колоде.
 - Во время повторения всё как в Anki: браузер открывается на текущей карточке.
+- Выбранная колода **выделяется в боковой панели** браузера (родители раскрываются, панель прокручивается к ней) — и при открытии, и при переключении. Поиск при этом не сбивается.
 - Меняется только **основное** окно браузера. Дополнительные окна из Multiple Browser Windows не трогаются.
 
 ## License
